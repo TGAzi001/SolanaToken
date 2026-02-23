@@ -1,0 +1,15 @@
+1. Generate Keypair
+        ↓
+2. Airdrop SOL (so you can pay fees)
+        ↓
+3. Create Mint (token definition)
+        ↓
+4. Create Token Account (wallet storage)
+        ↓
+5. Mint Tokens into Token Account
+
+The public key is : 8JQyZwkkbb8uYJvCJeCnMsSnVP8pwHhua17PYE9auvNF
+Successfully loaded your keypair securely, your publick key is : 8JQyZwkkbb8uYJvCJeCnMsSnVP8pwHhua17PYE9auvNF
+done creating the token mint: https://explorer.solana.com/address/1SZrRZnkzZGJqNvvifQMZVrC5ZzjVWarVF2AZHkCjsr?cluster=devnet
+so the address/ mint address  from the site above is this; 8JQyZwkkbb8uYJvCJeCnMsSnVP8pwHhua17PYE9auvNF 
+mint address 1SZrRZnkzZGJqNvvifQMZVrC5ZzjVWarVF2AZHkCjsr
